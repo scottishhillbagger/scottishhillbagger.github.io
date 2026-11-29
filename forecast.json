@@ -1,30 +1,14 @@
 {
   "days": [
-    "Sun",
     "Mon",
-    "Tue"
+    "Tue",
+    "Wed"
   ],
-  "updatedAt": "2026-11-28T15:05:00.000Z",
+  "updatedAt": "2026-11-29T15:00:00.000Z",
   "regions": [
     {
       "name": "Northwest Highlands",
       "forecast": [
-        {
-          "sky": "rain",
-          "windMphLow": 35,
-          "windMphHigh": 50,
-          "gustMph": 70,
-          "windDir": "SW",
-          "tempCLow": 0,
-          "tempCHigh": 1,
-          "cloudFree": 20,
-          "freezingLevel": 950,
-          "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "rain",
-          "status": "poor",
-          "reason": "gales 35-50mph, gusts 70mph, snow tops, appalling visibility"
-        },
         {
           "sky": "rain",
           "windMphLow": 55,
@@ -39,11 +23,11 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "storm-force 55-70mph, incessant heavy rain Skye/Wester Ross, flooding"
+          "reason": "severe gales 55-70mph, heavy rain all day, 10% cloud-free"
         },
         {
           "sky": "rain",
-          "windMphLow": 40,
+          "windMphLow": 30,
           "windMphHigh": 70,
           "gustMph": 70,
           "windDir": "SW",
@@ -55,29 +39,28 @@
           "amSky": "rain",
           "pmSky": "partly-cloudy",
           "status": "poor",
-          "reason": "severe gales 60-70mph early, persistent rain, flooding, slow clearance"
+          "reason": "severe gales 60-70mph AM, persistent rain, freezing level dropping rapidly"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 25,
+          "windMphHigh": 40,
+          "windDir": "W",
+          "tempCLow": 0,
+          "tempCHigh": 1,
+          "cloudFree": 30,
+          "freezingLevel": 950,
+          "visibility": "good",
+          "amSky": "partly-cloudy",
+          "pmSky": "partly-cloudy",
+          "status": "marginal",
+          "reason": "winter conditions, snow flurries above 700m, gusts 40mph, wind chill -10C"
         }
       ]
     },
     {
       "name": "West Highlands",
       "forecast": [
-        {
-          "sky": "rain",
-          "windMphLow": 35,
-          "windMphHigh": 50,
-          "gustMph": 70,
-          "windDir": "SW",
-          "tempCLow": 0,
-          "tempCHigh": 1,
-          "cloudFree": 20,
-          "freezingLevel": 950,
-          "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "rain",
-          "status": "poor",
-          "reason": "gales gusts 70mph Lochaber, snow tops, appalling visibility in snow"
-        },
         {
           "sky": "rain",
           "windMphLow": 60,
@@ -92,12 +75,13 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "storm-force 60-80mph, incessant heavy rain all day, flooding"
+          "reason": "severe gales 60-80mph, heavy rain all day, flooding, 10% cloud-free"
         },
         {
           "sky": "rain",
           "windMphLow": 25,
           "windMphHigh": 70,
+          "gustMph": 70,
           "windDir": "SW",
           "tempCLow": 0,
           "tempCHigh": 8,
@@ -107,7 +91,22 @@
           "amSky": "rain",
           "pmSky": "partly-cloudy",
           "status": "poor",
-          "reason": "risk 50-70mph severe gales, persistent rain slow to clear, flooding"
+          "reason": "severe gales 50-70mph AM, persistent rain, flooding, freezing level dropping fast"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 25,
+          "windMphHigh": 35,
+          "windDir": "W",
+          "tempCLow": 0,
+          "tempCHigh": 1,
+          "cloudFree": 40,
+          "freezingLevel": 950,
+          "visibility": "good",
+          "amSky": "partly-cloudy",
+          "pmSky": "partly-cloudy",
+          "status": "marginal",
+          "reason": "winter conditions, snow flurries above 800m, wind chill -10C, blustery"
         }
       ]
     },
@@ -115,22 +114,6 @@
       "name": "Cairngorms & Monadhliath",
       "forecast": [
         {
-          "sky": "snow",
-          "windMphLow": 40,
-          "windMphHigh": 55,
-          "gustMph": 70,
-          "windDir": "SW",
-          "tempCLow": 0,
-          "tempCHigh": 0,
-          "cloudFree": 30,
-          "freezingLevel": 900,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "rain",
-          "status": "poor",
-          "reason": "gales gusts 70mph on plateau, snow/hail showers, wind chill -12 to -17C"
-        },
-        {
           "sky": "rain",
           "windMphLow": 60,
           "windMphHigh": 80,
@@ -144,12 +127,13 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "storm-force 60-80mph, persistent heavy rain southwest, flooding"
+          "reason": "severe gales 60-80mph, persistent rain, poor visibility, mobility very difficult"
         },
         {
           "sky": "rain",
           "windMphLow": 25,
           "windMphHigh": 70,
+          "gustMph": 70,
           "windDir": "SW",
           "tempCLow": 0,
           "tempCHigh": 8,
@@ -159,7 +143,22 @@
           "amSky": "rain",
           "pmSky": "partly-cloudy",
           "status": "poor",
-          "reason": "risk 50-70mph severe gales, rain persisting near Drumochter, flooding"
+          "reason": "severe gales 50-70mph AM, rain much of day near Drumochter, freezing level dropping"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 25,
+          "windMphHigh": 35,
+          "windDir": "W",
+          "tempCLow": 0,
+          "tempCHigh": 1,
+          "cloudFree": 60,
+          "freezingLevel": 950,
+          "visibility": "excellent",
+          "amSky": "partly-cloudy",
+          "pmSky": "sun",
+          "status": "marginal",
+          "reason": "winter conditions, snow flurries above 700m, wind chill -10C, blustery 25-35mph"
         }
       ]
     },
@@ -167,22 +166,6 @@
       "name": "Southeastern Highlands",
       "forecast": [
         {
-          "sky": "snow",
-          "windMphLow": 40,
-          "windMphHigh": 55,
-          "gustMph": 70,
-          "windDir": "SW",
-          "tempCLow": 0,
-          "tempCHigh": 0,
-          "cloudFree": 20,
-          "freezingLevel": 900,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "rain",
-          "status": "poor",
-          "reason": "gales gusts 60-70mph, snow/hail showers, wind chill -12 to -15C"
-        },
-        {
           "sky": "rain",
           "windMphLow": 60,
           "windMphHigh": 80,
@@ -196,12 +179,13 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "storm-force 60-80mph, incessant heavy rain west-central, flooding"
+          "reason": "severe gales 60-80mph, heavy rain central areas, flooding, mobility very difficult"
         },
         {
           "sky": "rain",
           "windMphLow": 25,
           "windMphHigh": 70,
+          "gustMph": 70,
           "windDir": "SW",
           "tempCLow": 0,
           "tempCHigh": 8,
@@ -209,9 +193,24 @@
           "freezingLevel": 950,
           "visibility": "poor",
           "amSky": "rain",
-          "pmSky": "partly-cloudy",
+          "pmSky": "rain",
           "status": "poor",
-          "reason": "risk 50-70mph severe gales, persistent rain central highlands, flooding"
+          "reason": "severe gales 50-70mph AM, persistent rain central highlands, flooding risk"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 25,
+          "windMphHigh": 35,
+          "windDir": "W",
+          "tempCLow": 0,
+          "tempCHigh": 1,
+          "cloudFree": 60,
+          "freezingLevel": 950,
+          "visibility": "excellent",
+          "amSky": "partly-cloudy",
+          "pmSky": "sun",
+          "status": "marginal",
+          "reason": "winter conditions, snow flurries above 700m, wind chill -10C, blustery 25-35mph"
         }
       ]
     },
@@ -219,24 +218,8 @@
       "name": "Southern Uplands",
       "forecast": [
         {
-          "sky": "partly-cloudy",
-          "windMphLow": 30,
-          "windMphHigh": 40,
-          "gustMph": 50,
-          "windDir": "SW",
-          "tempCLow": 2,
-          "tempCHigh": 3,
-          "cloudFree": 40,
-          "freezingLevel": 9999,
-          "visibility": "moderate",
-          "amSky": "rain",
-          "pmSky": "partly-cloudy",
-          "status": "poor",
-          "reason": "gales gusts 50mph, heavy showery rain AM, wet snow high tops"
-        },
-        {
           "sky": "rain",
-          "windMphLow": 50,
+          "windMphLow": 55,
           "windMphHigh": 70,
           "gustMph": 70,
           "windDir": "SW",
@@ -248,7 +231,7 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "severe gales 50-70mph, incessant heavy rain Galloway, flooding"
+          "reason": "severe gales 55-70mph, heavy rain all day west-central, flooding, 10% cloud-free"
         },
         {
           "sky": "rain",
@@ -264,14 +247,29 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "severe gales gusts 70mph, persistent heavy rain Galloway all day, flooding"
+          "reason": "severe gales 50-60mph gusts 70mph, heavy rain all day, blanket cloud, flooding"
+        },
+        {
+          "sky": "sun",
+          "windMphLow": 20,
+          "windMphHigh": 30,
+          "windDir": "W",
+          "tempCLow": 2,
+          "tempCHigh": 3,
+          "cloudFree": 80,
+          "freezingLevel": 9999,
+          "visibility": "excellent",
+          "amSky": "partly-cloudy",
+          "pmSky": "sun",
+          "status": "go",
+          "reason": "frequent sunshine, mostly dry, 80% cloud-free, light winds 20-30mph"
         }
       ]
     }
   ],
-  "_generated": "2026-11-28T22:29:12.545Z",
-  "_anchorDate": "2026-11-29",
-  "_mwisUpdatedAt": "2026-11-28T15:05:00.000Z",
+  "_generated": "2026-11-29T22:39:47.915Z",
+  "_anchorDate": "2026-11-30",
+  "_mwisUpdatedAt": "2026-11-29T15:00:00.000Z",
   "_model": "claude-sonnet-4-6",
   "_promptVersion": "2026-10-18",
   "_schemaVersion": 2
