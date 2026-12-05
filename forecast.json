@@ -1,44 +1,29 @@
 {
   "days": [
-    "Sat",
     "Sun",
-    "Mon"
+    "Mon",
+    "Tue"
   ],
-  "updatedAt": "2026-12-04T15:00:00.000Z",
+  "updatedAt": "2026-12-05T15:00:00.000Z",
   "regions": [
     {
       "name": "Northwest Highlands",
       "forecast": [
         {
-          "sky": "rain",
-          "windMphLow": 20,
-          "windMphHigh": 30,
-          "gustMph": 40,
-          "windDir": "SW",
-          "tempCLow": 1,
-          "tempCHigh": 3,
-          "cloudFree": 20,
-          "freezingLevel": 1000,
-          "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "partly-cloudy",
-          "status": "poor",
-          "reason": "early rain/snow tops, 40mph SW dawn, cloud shrouding 600-800m"
-        },
-        {
-          "sky": "partly-cloudy",
+          "sky": "sun",
           "windMphLow": 10,
           "windMphHigh": 20,
+          "gustMph": 30,
           "windDir": "S",
-          "tempCLow": 1,
+          "tempCLow": 0,
           "tempCHigh": 3,
-          "cloudFree": 80,
+          "cloudFree": 92,
           "freezingLevel": 900,
           "visibility": "excellent",
           "amSky": "sun",
           "pmSky": "partly-cloudy",
           "status": "go",
-          "reason": "mostly cloud-free, light winds, excellent visibility, dry until evening"
+          "reason": "clear hills, weak sun, gusts 25-30mph later, dry until evening"
         },
         {
           "sky": "rain",
@@ -53,7 +38,22 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "persistent rain west, 30-40mph SW, blanket cloud, below 10% cloud-free"
+          "reason": "persistent heavy rain west, blanket cloud, 30-40mph wind chill -8C"
+        },
+        {
+          "sky": "rain",
+          "windMphLow": 35,
+          "windMphHigh": 50,
+          "windDir": "SW",
+          "tempCLow": 4,
+          "tempCHigh": 4,
+          "cloudFree": 10,
+          "freezingLevel": 9999,
+          "visibility": "poor",
+          "amSky": "rain",
+          "pmSky": "rain",
+          "status": "poor",
+          "reason": "35-50mph gusts, persistent heavy rain Skye/Torridon, mountains shrouded"
         }
       ]
     },
@@ -61,35 +61,20 @@
       "name": "West Highlands",
       "forecast": [
         {
-          "sky": "rain",
-          "windMphLow": 15,
-          "windMphHigh": 25,
-          "gustMph": 40,
-          "windDir": "SW",
-          "tempCLow": 2,
-          "tempCHigh": 4,
-          "cloudFree": 10,
-          "freezingLevel": 1100,
-          "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "partly-cloudy",
-          "status": "poor",
-          "reason": "rain at dawn, brief snow tops, 30-40mph SW early, cloud 500-700m"
-        },
-        {
           "sky": "partly-cloudy",
           "windMphLow": 10,
-          "windMphHigh": 25,
+          "windMphHigh": 20,
+          "gustMph": 30,
           "windDir": "S",
-          "tempCLow": 2,
+          "tempCLow": 1,
           "tempCHigh": 4,
-          "cloudFree": 80,
+          "cloudFree": 90,
           "freezingLevel": 900,
           "visibility": "excellent",
           "amSky": "sun",
           "pmSky": "partly-cloudy",
           "status": "go",
-          "reason": "largely dry, mostly cloud-free, light winds, excellent visibility"
+          "reason": "mostly clear inland, weak sun, gusts 25-30mph coasts afternoon, dry"
         },
         {
           "sky": "rain",
@@ -104,7 +89,22 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "rain/drizzle all day, 25-40mph SW near Ben Nevis, blanket cloud below 10%"
+          "reason": "rain persistent near Loch Linnhe, blanket cloud, gusts to 40mph Ben Nevis"
+        },
+        {
+          "sky": "rain",
+          "windMphLow": 30,
+          "windMphHigh": 50,
+          "windDir": "SW",
+          "tempCLow": 4,
+          "tempCHigh": 4,
+          "cloudFree": 10,
+          "freezingLevel": 9999,
+          "visibility": "poor",
+          "amSky": "rain",
+          "pmSky": "rain",
+          "status": "poor",
+          "reason": "30-50mph strengthening, persistent heavy rain, mountains shrouded all day"
         }
       ]
     },
@@ -112,35 +112,20 @@
       "name": "Cairngorms & Monadhliath",
       "forecast": [
         {
-          "sky": "rain",
-          "windMphLow": 20,
-          "windMphHigh": 25,
-          "gustMph": 50,
-          "windDir": "SW",
-          "tempCLow": 1,
-          "tempCHigh": 4,
-          "cloudFree": 20,
-          "freezingLevel": 1200,
-          "visibility": "moderate",
-          "amSky": "rain",
-          "pmSky": "partly-cloudy",
-          "status": "poor",
-          "reason": "rain/snow flurries, gusts 50mph at first light, cloud 700-900m early"
-        },
-        {
           "sky": "sun",
           "windMphLow": 10,
           "windMphHigh": 20,
+          "gustMph": 25,
           "windDir": "S",
-          "tempCLow": 1,
-          "tempCHigh": 3,
-          "cloudFree": 80,
+          "tempCLow": 0,
+          "tempCHigh": 2,
+          "cloudFree": 90,
           "freezingLevel": 900,
           "visibility": "excellent",
           "amSky": "sun",
           "pmSky": "partly-cloudy",
           "status": "go",
-          "reason": "sunshine, excellent visibility, mostly cloud-free, light winds all day"
+          "reason": "sunshine, mountains clear, gusts 25mph later, dry until night"
         },
         {
           "sky": "cloud",
@@ -151,11 +136,26 @@
           "tempCHigh": 4,
           "cloudFree": 20,
           "freezingLevel": 9999,
-          "visibility": "poor",
+          "visibility": "moderate",
           "amSky": "cloud",
-          "pmSky": "cloud",
+          "pmSky": "rain",
           "status": "poor",
-          "reason": "25-40mph SW on Cairngorms, blanket cloud, damp/drizzle, hazy murky west"
+          "reason": "25-40mph strongest on Cairngorms, blanket cloud, damp/drizzly widely"
+        },
+        {
+          "sky": "rain",
+          "windMphLow": 30,
+          "windMphHigh": 50,
+          "windDir": "SW",
+          "tempCLow": 4,
+          "tempCHigh": 4,
+          "cloudFree": 20,
+          "freezingLevel": 9999,
+          "visibility": "moderate",
+          "amSky": "rain",
+          "pmSky": "rain",
+          "status": "poor",
+          "reason": "30-50mph strengthening, rain west of A9, high terrain shrouded all day"
         }
       ]
     },
@@ -163,35 +163,20 @@
       "name": "Southeastern Highlands",
       "forecast": [
         {
-          "sky": "rain",
-          "windMphLow": 15,
-          "windMphHigh": 25,
-          "gustMph": 50,
-          "windDir": "SW",
-          "tempCLow": 2,
-          "tempCHigh": 4,
-          "cloudFree": 10,
-          "freezingLevel": 1200,
-          "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "sun",
-          "status": "poor",
-          "reason": "rain/snow flurries, gusts 50mph high tops at dawn, cloud 500-700m morning"
-        },
-        {
           "sky": "partly-cloudy",
           "windMphLow": 10,
           "windMphHigh": 20,
+          "gustMph": 25,
           "windDir": "S",
-          "tempCLow": 1,
+          "tempCLow": 0,
           "tempCHigh": 3,
-          "cloudFree": 70,
+          "cloudFree": 80,
           "freezingLevel": 900,
           "visibility": "good",
           "amSky": "sun",
           "pmSky": "cloud",
           "status": "marginal",
-          "reason": "cloud-free drops 70% to 30% PM, fog risk, low confidence afternoon"
+          "reason": "cloud banks developing afternoon, 80% dropping to 30% by dusk, wind rising"
         },
         {
           "sky": "cloud",
@@ -202,11 +187,26 @@
           "tempCHigh": 4,
           "cloudFree": 10,
           "freezingLevel": 9999,
-          "visibility": "poor",
+          "visibility": "moderate",
           "amSky": "cloud",
-          "pmSky": "cloud",
+          "pmSky": "rain",
           "status": "poor",
-          "reason": "25-35mph SW, blanket cloud mid-lower slopes, drizzle, only 10% cloud-free"
+          "reason": "25-35mph gusts affecting balance, blanket cloud, damp drizzle widely"
+        },
+        {
+          "sky": "rain",
+          "windMphLow": 30,
+          "windMphHigh": 50,
+          "windDir": "SW",
+          "tempCLow": 4,
+          "tempCHigh": 4,
+          "cloudFree": 10,
+          "freezingLevel": 9999,
+          "visibility": "poor",
+          "amSky": "rain",
+          "pmSky": "rain",
+          "status": "poor",
+          "reason": "30-50mph strengthening, heavy rain west-central, mountains shrouded all day"
         }
       ]
     },
@@ -214,34 +214,19 @@
       "name": "Southern Uplands",
       "forecast": [
         {
-          "sky": "rain",
-          "windMphLow": 20,
-          "windMphHigh": 35,
-          "windDir": "SW",
-          "tempCLow": 3,
-          "tempCHigh": 5,
-          "cloudFree": 10,
-          "freezingLevel": 9999,
-          "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "partly-cloudy",
-          "status": "poor",
-          "reason": "30-35mph SW morning, persistent rain, fog from lower slopes, 10% cloud-free"
-        },
-        {
           "sky": "cloud",
           "windMphLow": 10,
           "windMphHigh": 20,
           "windDir": "SE",
           "tempCLow": 3,
           "tempCHigh": 4,
-          "cloudFree": 20,
+          "cloudFree": 50,
           "freezingLevel": 9999,
-          "visibility": "poor",
+          "visibility": "moderate",
           "amSky": "cloud",
-          "pmSky": "cloud",
-          "status": "poor",
-          "reason": "extensive low cloud/fog all day, mostly cloudy, only 20% cloud-free"
+          "pmSky": "rain",
+          "status": "marginal",
+          "reason": "extensive fog/cloud at varied heights, drizzle Galloway, 50% cloud-free dropping"
         },
         {
           "sky": "cloud",
@@ -254,16 +239,31 @@
           "freezingLevel": 9999,
           "visibility": "poor",
           "amSky": "cloud",
-          "pmSky": "cloud",
+          "pmSky": "rain",
           "status": "poor",
-          "reason": "blanket cloud mid-lower slopes, drizzle, 25-30mph SW, hazy murky most areas"
+          "reason": "blanket cloud, drizzle/light rain, murky visibility, 25-30mph wind chill"
+        },
+        {
+          "sky": "rain",
+          "windMphLow": 25,
+          "windMphHigh": 40,
+          "windDir": "SW",
+          "tempCLow": 4,
+          "tempCHigh": 4,
+          "cloudFree": 10,
+          "freezingLevel": 9999,
+          "visibility": "poor",
+          "amSky": "rain",
+          "pmSky": "rain",
+          "status": "poor",
+          "reason": "25-40mph strengthening, persistent rain Galloway, heavier falls developing, hills shrouded"
         }
       ]
     }
   ],
-  "_generated": "2026-12-04T23:12:44.638Z",
-  "_anchorDate": "2026-12-05",
-  "_mwisUpdatedAt": "2026-12-04T15:00:00.000Z",
+  "_generated": "2026-12-05T22:41:41.381Z",
+  "_anchorDate": "2026-12-06",
+  "_mwisUpdatedAt": "2026-12-05T15:00:00.000Z",
   "_model": "claude-sonnet-4-6",
   "_promptVersion": "2026-10-18",
   "_schemaVersion": 2
