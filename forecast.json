@@ -1,44 +1,28 @@
 {
   "days": [
-    "Sun",
     "Mon",
-    "Tue"
+    "Tue",
+    "Wed"
   ],
-  "updatedAt": "2026-12-05T15:00:00.000Z",
+  "updatedAt": "2026-12-06T15:00:00.000Z",
   "regions": [
     {
       "name": "Northwest Highlands",
       "forecast": [
         {
-          "sky": "sun",
-          "windMphLow": 10,
-          "windMphHigh": 20,
-          "gustMph": 30,
-          "windDir": "S",
-          "tempCLow": 0,
-          "tempCHigh": 3,
-          "cloudFree": 92,
-          "freezingLevel": 900,
-          "visibility": "excellent",
-          "amSky": "sun",
-          "pmSky": "partly-cloudy",
-          "status": "go",
-          "reason": "clear hills, weak sun, gusts 25-30mph later, dry until evening"
-        },
-        {
           "sky": "rain",
-          "windMphLow": 30,
+          "windMphLow": 25,
           "windMphHigh": 40,
           "windDir": "SW",
           "tempCLow": 4,
           "tempCHigh": 4,
-          "cloudFree": 10,
+          "cloudFree": 5,
           "freezingLevel": 9999,
           "visibility": "poor",
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "persistent heavy rain west, blanket cloud, 30-40mph wind chill -8C"
+          "reason": "persistent rain all day, blanket low cloud, gusts to 40mph"
         },
         {
           "sky": "rain",
@@ -53,7 +37,23 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "35-50mph gusts, persistent heavy rain Skye/Torridon, mountains shrouded"
+          "reason": "50mph winds, heavy rain Skye & Torridon, mountains shrouded all day"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 40,
+          "windMphHigh": 50,
+          "gustMph": 60,
+          "windDir": "W",
+          "tempCLow": 2,
+          "tempCHigh": 3,
+          "cloudFree": 20,
+          "freezingLevel": 9999,
+          "visibility": "moderate",
+          "amSky": "snow",
+          "pmSky": "partly-cloudy",
+          "status": "poor",
+          "reason": "gusts 60mph early, snow on higher Munros, arduous walking all day"
         }
       ]
     },
@@ -61,35 +61,20 @@
       "name": "West Highlands",
       "forecast": [
         {
-          "sky": "partly-cloudy",
-          "windMphLow": 10,
-          "windMphHigh": 20,
-          "gustMph": 30,
-          "windDir": "S",
-          "tempCLow": 1,
-          "tempCHigh": 4,
-          "cloudFree": 90,
-          "freezingLevel": 900,
-          "visibility": "excellent",
-          "amSky": "sun",
-          "pmSky": "partly-cloudy",
-          "status": "go",
-          "reason": "mostly clear inland, weak sun, gusts 25-30mph coasts afternoon, dry"
-        },
-        {
           "sky": "rain",
-          "windMphLow": 25,
-          "windMphHigh": 40,
+          "windMphLow": 20,
+          "windMphHigh": 30,
+          "gustMph": 40,
           "windDir": "SW",
           "tempCLow": 4,
           "tempCHigh": 4,
-          "cloudFree": 10,
+          "cloudFree": 5,
           "freezingLevel": 9999,
           "visibility": "poor",
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "rain persistent near Loch Linnhe, blanket cloud, gusts to 40mph Ben Nevis"
+          "reason": "persistent rain, blanket low cloud below summits, gusts 40mph Ben Nevis"
         },
         {
           "sky": "rain",
@@ -98,13 +83,29 @@
           "windDir": "SW",
           "tempCLow": 4,
           "tempCHigh": 4,
-          "cloudFree": 10,
+          "cloudFree": 5,
           "freezingLevel": 9999,
           "visibility": "poor",
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "30-50mph strengthening, persistent heavy rain, mountains shrouded all day"
+          "reason": "persistent heavy rain, 50mph winds, mountains shrouded to lower slopes"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 40,
+          "windMphHigh": 50,
+          "gustMph": 60,
+          "windDir": "W",
+          "tempCLow": 2,
+          "tempCHigh": 3,
+          "cloudFree": 20,
+          "freezingLevel": 9999,
+          "visibility": "moderate",
+          "amSky": "snow",
+          "pmSky": "partly-cloudy",
+          "status": "poor",
+          "reason": "gusts 60mph early, snow higher Munros Lochaber, arduous mobility in exposure"
         }
       ]
     },
@@ -112,25 +113,10 @@
       "name": "Cairngorms & Monadhliath",
       "forecast": [
         {
-          "sky": "sun",
-          "windMphLow": 10,
-          "windMphHigh": 20,
-          "gustMph": 25,
-          "windDir": "S",
-          "tempCLow": 0,
-          "tempCHigh": 2,
-          "cloudFree": 90,
-          "freezingLevel": 900,
-          "visibility": "excellent",
-          "amSky": "sun",
-          "pmSky": "partly-cloudy",
-          "status": "go",
-          "reason": "sunshine, mountains clear, gusts 25mph later, dry until night"
-        },
-        {
           "sky": "cloud",
-          "windMphLow": 25,
-          "windMphHigh": 40,
+          "windMphLow": 20,
+          "windMphHigh": 30,
+          "gustMph": 40,
           "windDir": "SW",
           "tempCLow": 4,
           "tempCHigh": 4,
@@ -138,9 +124,9 @@
           "freezingLevel": 9999,
           "visibility": "moderate",
           "amSky": "cloud",
-          "pmSky": "rain",
+          "pmSky": "cloud",
           "status": "poor",
-          "reason": "25-40mph strongest on Cairngorms, blanket cloud, damp/drizzly widely"
+          "reason": "summits shrouded widely, patchy rain, gusts 40mph higher Cairngorms"
         },
         {
           "sky": "rain",
@@ -155,7 +141,23 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "30-50mph strengthening, rain west of A9, high terrain shrouded all day"
+          "reason": "50mph winds strengthening, heavy rain west of A9, high terrain shrouded"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 40,
+          "windMphHigh": 50,
+          "gustMph": 60,
+          "windDir": "W",
+          "tempCLow": 2,
+          "tempCHigh": 3,
+          "cloudFree": 30,
+          "freezingLevel": 9999,
+          "visibility": "good",
+          "amSky": "snow",
+          "pmSky": "partly-cloudy",
+          "status": "poor",
+          "reason": "gusts 60mph morning, snow higher Munros, arduous walking all day"
         }
       ]
     },
@@ -163,35 +165,20 @@
       "name": "Southeastern Highlands",
       "forecast": [
         {
-          "sky": "partly-cloudy",
-          "windMphLow": 10,
-          "windMphHigh": 20,
-          "gustMph": 25,
-          "windDir": "S",
-          "tempCLow": 0,
-          "tempCHigh": 3,
-          "cloudFree": 80,
-          "freezingLevel": 900,
-          "visibility": "good",
-          "amSky": "sun",
-          "pmSky": "cloud",
-          "status": "marginal",
-          "reason": "cloud banks developing afternoon, 80% dropping to 30% by dusk, wind rising"
-        },
-        {
           "sky": "cloud",
-          "windMphLow": 25,
-          "windMphHigh": 35,
+          "windMphLow": 20,
+          "windMphHigh": 25,
+          "gustMph": 30,
           "windDir": "SW",
           "tempCLow": 4,
           "tempCHigh": 4,
           "cloudFree": 10,
           "freezingLevel": 9999,
-          "visibility": "moderate",
+          "visibility": "poor",
           "amSky": "cloud",
-          "pmSky": "rain",
-          "status": "poor",
-          "reason": "25-35mph gusts affecting balance, blanket cloud, damp drizzle widely"
+          "pmSky": "cloud",
+          "status": "marginal",
+          "reason": "blanket cloud on summits, patchy drizzle, poor visibility west, breezy tops"
         },
         {
           "sky": "rain",
@@ -206,7 +193,23 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "30-50mph strengthening, heavy rain west-central, mountains shrouded all day"
+          "reason": "50mph winds, heavy rain central highlands, summits shrouded all day"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 40,
+          "windMphHigh": 50,
+          "gustMph": 60,
+          "windDir": "W",
+          "tempCLow": 2,
+          "tempCHigh": 3,
+          "cloudFree": 40,
+          "freezingLevel": 9999,
+          "visibility": "good",
+          "amSky": "snow",
+          "pmSky": "partly-cloudy",
+          "status": "poor",
+          "reason": "gusts 60mph morning, snow higher Munros, arduous walking in exposure"
         }
       ]
     },
@@ -215,22 +218,7 @@
       "forecast": [
         {
           "sky": "cloud",
-          "windMphLow": 10,
-          "windMphHigh": 20,
-          "windDir": "SE",
-          "tempCLow": 3,
-          "tempCHigh": 4,
-          "cloudFree": 50,
-          "freezingLevel": 9999,
-          "visibility": "moderate",
-          "amSky": "cloud",
-          "pmSky": "rain",
-          "status": "marginal",
-          "reason": "extensive fog/cloud at varied heights, drizzle Galloway, 50% cloud-free dropping"
-        },
-        {
-          "sky": "cloud",
-          "windMphLow": 25,
+          "windMphLow": 20,
           "windMphHigh": 30,
           "windDir": "SW",
           "tempCLow": 5,
@@ -239,9 +227,9 @@
           "freezingLevel": 9999,
           "visibility": "poor",
           "amSky": "cloud",
-          "pmSky": "rain",
-          "status": "poor",
-          "reason": "blanket cloud, drizzle/light rain, murky visibility, 25-30mph wind chill"
+          "pmSky": "cloud",
+          "status": "marginal",
+          "reason": "blanket cloud on summits, drizzly, murky — manageable but damp"
         },
         {
           "sky": "rain",
@@ -256,14 +244,29 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "25-40mph strengthening, persistent rain Galloway, heavier falls developing, hills shrouded"
+          "reason": "40mph gusts, persistent rain Dumfries & Galloway, summits shrouded all day"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 35,
+          "windMphHigh": 50,
+          "windDir": "W",
+          "tempCLow": 3,
+          "tempCHigh": 4,
+          "cloudFree": 50,
+          "freezingLevel": 9999,
+          "visibility": "good",
+          "amSky": "rain",
+          "pmSky": "partly-cloudy",
+          "status": "poor",
+          "reason": "50mph winds, strenuous to arduous walking, showers Galloway, significant wind chill"
         }
       ]
     }
   ],
-  "_generated": "2026-12-05T22:41:41.381Z",
-  "_anchorDate": "2026-12-06",
-  "_mwisUpdatedAt": "2026-12-05T15:00:00.000Z",
+  "_generated": "2026-12-06T22:46:03.689Z",
+  "_anchorDate": "2026-12-07",
+  "_mwisUpdatedAt": "2026-12-06T15:00:00.000Z",
   "_model": "claude-sonnet-4-6",
   "_promptVersion": "2026-10-18",
   "_schemaVersion": 2
