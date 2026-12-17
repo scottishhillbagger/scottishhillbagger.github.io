@@ -1,10 +1,10 @@
 {
   "days": [
-    "Thu",
     "Fri",
-    "Sat"
+    "Sat",
+    "Sun"
   ],
-  "updatedAt": "2026-12-16T16:29:00.000Z",
+  "updatedAt": "2026-12-17T15:07:00.000Z",
   "regions": [
     {
       "name": "Northwest Highlands",
@@ -12,39 +12,22 @@
         {
           "sky": "rain",
           "windMphLow": 30,
-          "windMphHigh": 50,
-          "gustMph": 70,
-          "windDir": "S",
-          "tempCLow": -1,
-          "tempCHigh": 1,
-          "cloudFree": 20,
-          "freezingLevel": 800,
-          "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "rain",
-          "status": "poor",
-          "reason": "storm-force gusts 60-70mph near Skye, showers snow tops, 20% cloud-free"
-        },
-        {
-          "sky": "cloud",
-          "windMphLow": 30,
           "windMphHigh": 45,
           "windDir": "S",
           "tempCLow": 0,
           "tempCHigh": 1,
           "cloudFree": 20,
           "freezingLevel": 950,
-          "visibility": "moderate",
-          "amSky": "cloud",
-          "pmSky": "cloud",
+          "visibility": "poor",
+          "amSky": "rain",
+          "pmSky": "rain",
           "status": "poor",
-          "reason": "gales 30-45mph, hill cloud bases 600-800m, only 20% cloud-free, snow tops"
+          "reason": "blustery 30-45mph, hill fog, snow above 700m, wind chill -10C"
         },
         {
-          "sky": "partly-cloudy",
+          "sky": "cloud",
           "windMphLow": 25,
-          "windMphHigh": 40,
-          "gustMph": 45,
+          "windMphHigh": 45,
           "windDir": "SE",
           "tempCLow": 1,
           "tempCHigh": 1,
@@ -54,7 +37,22 @@
           "amSky": "cloud",
           "pmSky": "partly-cloudy",
           "status": "marginal",
-          "reason": "gusts 45mph north, cloud bases 700-900m, patchy snow tops, 40% cloud-free"
+          "reason": "overcast with cloud 700-900m, gusts 45mph north, wind chill -10C"
+        },
+        {
+          "sky": "snow",
+          "windMphLow": 25,
+          "windMphHigh": 40,
+          "windDir": "NW",
+          "tempCLow": -3,
+          "tempCHigh": -2,
+          "cloudFree": 20,
+          "freezingLevel": 500,
+          "visibility": "poor",
+          "amSky": "snow",
+          "pmSky": "cloud",
+          "status": "poor",
+          "reason": "frequent snowfall, near whiteout in precip, freezing level dropping to 500m"
         }
       ]
     },
@@ -63,22 +61,6 @@
       "forecast": [
         {
           "sky": "rain",
-          "windMphLow": 35,
-          "windMphHigh": 50,
-          "gustMph": 70,
-          "windDir": "S",
-          "tempCLow": -1,
-          "tempCHigh": 2,
-          "cloudFree": 10,
-          "freezingLevel": 800,
-          "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "rain",
-          "status": "poor",
-          "reason": "storm-force gusts 60-70mph high tops, increasingly heavy rain, snow above 600m, 10% cloud-free south"
-        },
-        {
-          "sky": "cloud",
           "windMphLow": 25,
           "windMphHigh": 40,
           "windDir": "S",
@@ -86,11 +68,11 @@
           "tempCHigh": 1,
           "cloudFree": 10,
           "freezingLevel": 950,
-          "visibility": "moderate",
-          "amSky": "cloud",
-          "pmSky": "cloud",
+          "visibility": "poor",
+          "amSky": "rain",
+          "pmSky": "rain",
           "status": "poor",
-          "reason": "extensive cloud bases 600-800m, only 10% cloud-free, snow tops, winds 25-40mph"
+          "reason": "frequent showers, cloud 600-800m, snow above 700m, wind chill -10C"
         },
         {
           "sky": "cloud",
@@ -102,32 +84,31 @@
           "cloudFree": 30,
           "freezingLevel": 1000,
           "visibility": "good",
-          "amSky": "cloud",
+          "amSky": "rain",
+          "pmSky": "cloud",
+          "status": "marginal",
+          "reason": "cloud bases 400-700m, patchy rain and summit snow AM, gusts 40mph"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 25,
+          "windMphHigh": 35,
+          "windDir": "NW",
+          "tempCLow": -2,
+          "tempCHigh": -1,
+          "cloudFree": 45,
+          "freezingLevel": 600,
+          "visibility": "good",
+          "amSky": "snow",
           "pmSky": "partly-cloudy",
           "status": "marginal",
-          "reason": "cloud bases 400-700m, 30% cloud-free, patchy rain/snow tops, gusty with wind chill"
+          "reason": "patchy snow north Lochaber, freezing level to 600m, blustery gusts"
         }
       ]
     },
     {
       "name": "Cairngorms & Monadhliath",
       "forecast": [
-        {
-          "sky": "partly-cloudy",
-          "windMphLow": 35,
-          "windMphHigh": 50,
-          "gustMph": 70,
-          "windDir": "S",
-          "tempCLow": -1,
-          "tempCHigh": 1,
-          "cloudFree": 20,
-          "freezingLevel": 800,
-          "visibility": "good",
-          "amSky": "partly-cloudy",
-          "pmSky": "cloud",
-          "status": "poor",
-          "reason": "storm-force gusts 60-70mph Cairngorm plateau, severe wind chill -10 to -15C, snow flurries"
-        },
         {
           "sky": "cloud",
           "windMphLow": 30,
@@ -141,23 +122,37 @@
           "amSky": "cloud",
           "pmSky": "cloud",
           "status": "poor",
-          "reason": "gales 30-45mph risk sustained morning, snow tops, cloud bases 700-900m, 20% cloud-free"
+          "reason": "30-45mph blustery, hill fog, snow above 700m, wind chill -10C"
         },
         {
           "sky": "cloud",
           "windMphLow": 25,
-          "windMphHigh": 40,
-          "gustMph": 45,
+          "windMphHigh": 45,
           "windDir": "SE",
           "tempCLow": 1,
           "tempCHigh": 1,
           "cloudFree": 30,
           "freezingLevel": 1000,
           "visibility": "good",
-          "amSky": "cloud",
-          "pmSky": "partly-cloudy",
+          "amSky": "rain",
+          "pmSky": "cloud",
           "status": "marginal",
-          "reason": "cloud bases 400-700m, patchy rain and summit snow morning, gusts 45mph north"
+          "reason": "cloud 400-700m, rain and summit snow AM, gusts 45mph north, wind chill -10C"
+        },
+        {
+          "sky": "snow",
+          "windMphLow": 25,
+          "windMphHigh": 40,
+          "windDir": "NW",
+          "tempCLow": -2,
+          "tempCHigh": -1,
+          "cloudFree": 20,
+          "freezingLevel": 600,
+          "visibility": "poor",
+          "amSky": "cloud",
+          "pmSky": "snow",
+          "status": "poor",
+          "reason": "zone of heavy snowfall moving in, near whiteout in precip, freezing level 600m"
         }
       ]
     },
@@ -166,22 +161,6 @@
       "forecast": [
         {
           "sky": "rain",
-          "windMphLow": 40,
-          "windMphHigh": 50,
-          "gustMph": 70,
-          "windDir": "S",
-          "tempCLow": -1,
-          "tempCHigh": 2,
-          "cloudFree": 10,
-          "freezingLevel": 800,
-          "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "rain",
-          "status": "poor",
-          "reason": "storm-force gusts 70mph, cloud bases 400-600m, showery snow tops, 10% cloud-free south"
-        },
-        {
-          "sky": "cloud",
           "windMphLow": 25,
           "windMphHigh": 40,
           "windDir": "S",
@@ -189,11 +168,11 @@
           "tempCHigh": 1,
           "cloudFree": 10,
           "freezingLevel": 950,
-          "visibility": "moderate",
-          "amSky": "cloud",
-          "pmSky": "cloud",
+          "visibility": "poor",
+          "amSky": "rain",
+          "pmSky": "rain",
           "status": "poor",
-          "reason": "extensive cloud bases 600-800m, persistent rain/snow, only 10% cloud-free, winds 25-40mph"
+          "reason": "frequent showers, cloud 600-800m, snow above 700m, wind chill -10C"
         },
         {
           "sky": "cloud",
@@ -204,33 +183,32 @@
           "tempCHigh": 1,
           "cloudFree": 20,
           "freezingLevel": 1000,
-          "visibility": "poor",
-          "amSky": "cloud",
+          "visibility": "moderate",
+          "amSky": "rain",
           "pmSky": "cloud",
           "status": "poor",
-          "reason": "cloud bases 300-500m, misty murky all day, rain and summit snow persisting morning, 20% cloud-free"
+          "reason": "cloud bases 300-500m, persistent rain and summit snow AM, murky all day"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 25,
+          "windMphHigh": 35,
+          "windDir": "NW",
+          "tempCLow": -2,
+          "tempCHigh": -1,
+          "cloudFree": 45,
+          "freezingLevel": 600,
+          "visibility": "good",
+          "amSky": "snow",
+          "pmSky": "partly-cloudy",
+          "status": "marginal",
+          "reason": "patchy snow Ben Lawers to Glenshee, freezing level 600m, blustery NW"
         }
       ]
     },
     {
       "name": "Southern Uplands",
       "forecast": [
-        {
-          "sky": "rain",
-          "windMphLow": 35,
-          "windMphHigh": 50,
-          "gustMph": 70,
-          "windDir": "S",
-          "tempCLow": 1,
-          "tempCHigh": 3,
-          "cloudFree": 10,
-          "freezingLevel": 9999,
-          "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "rain",
-          "status": "poor",
-          "reason": "gales 60-70mph western tops, persistent rain Galloway, cloud bases 200-500m, murky throughout"
-        },
         {
           "sky": "partly-cloudy",
           "windMphLow": 20,
@@ -239,35 +217,49 @@
           "tempCLow": 2,
           "tempCHigh": 3,
           "cloudFree": 20,
-          "freezingLevel": 750,
+          "freezingLevel": 9999,
           "visibility": "moderate",
-          "amSky": "cloud",
+          "amSky": "rain",
           "pmSky": "partly-cloudy",
           "status": "marginal",
-          "reason": "showery with sleet above 600m, cloud bases ~600m, 20% cloud-free, blustery wind chill"
+          "reason": "hill fog extensive, showers with sleet above 600m, wind chill -5 to -8C"
         },
         {
           "sky": "cloud",
           "windMphLow": 20,
-          "windMphHigh": 30,
-          "gustMph": 35,
+          "windMphHigh": 35,
           "windDir": "SE",
           "tempCLow": 2,
           "tempCHigh": 2,
           "cloudFree": 30,
           "freezingLevel": 9999,
           "visibility": "moderate",
-          "amSky": "cloud",
-          "pmSky": "partly-cloudy",
+          "amSky": "rain",
+          "pmSky": "cloud",
           "status": "marginal",
-          "reason": "cloud shrouding hills all day, rain may persist Galloway, hazy murky visibility in places"
+          "reason": "cloud shrouding hills all day, lingering rain Galloway, blustery wind chill"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 25,
+          "windMphHigh": 30,
+          "windDir": "NW",
+          "tempCLow": 1,
+          "tempCHigh": 2,
+          "cloudFree": 60,
+          "freezingLevel": 9999,
+          "visibility": "excellent",
+          "amSky": "partly-cloudy",
+          "pmSky": "sun",
+          "status": "go",
+          "reason": "broken cloud, patches of sun, mostly dry, good visibility, light NW winds"
         }
       ]
     }
   ],
-  "_generated": "2026-12-16T23:01:22.671Z",
-  "_anchorDate": "2026-12-17",
-  "_mwisUpdatedAt": "2026-12-16T16:29:00.000Z",
+  "_generated": "2026-12-17T20:32:17.519Z",
+  "_anchorDate": "2026-12-18",
+  "_mwisUpdatedAt": "2026-12-17T15:07:00.000Z",
   "_model": "claude-sonnet-4-6",
   "_promptVersion": "2026-10-18",
   "_schemaVersion": 2
