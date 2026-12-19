@@ -1,58 +1,58 @@
 {
   "days": [
-    "Sat",
     "Sun",
-    "Mon"
+    "Mon",
+    "Tue"
   ],
-  "updatedAt": "2026-12-18T15:08:00.000Z",
+  "updatedAt": "2026-12-19T12:27:00.000Z",
   "regions": [
     {
       "name": "Northwest Highlands",
       "forecast": [
         {
-          "sky": "cloud",
-          "windMphLow": 15,
-          "windMphHigh": 30,
-          "windDir": "E",
-          "tempCLow": 1,
-          "tempCHigh": 1,
-          "cloudFree": 10,
-          "freezingLevel": 1100,
-          "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "cloud",
-          "status": "poor",
-          "reason": "hills foggy below 300m, persistent rain east, almost no cloud-free summits"
-        },
-        {
-          "sky": "snow",
-          "windMphLow": 25,
-          "windMphHigh": 40,
-          "windDir": "NW",
-          "tempCLow": -3,
-          "tempCHigh": -1,
-          "cloudFree": 10,
-          "freezingLevel": 675,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "snow",
-          "status": "poor",
-          "reason": "frequent snow to 450m, 40mph winds, near whiteout, wind chill severe"
-        },
-        {
           "sky": "snow",
           "windMphLow": 30,
           "windMphHigh": 50,
+          "windDir": "NW",
+          "tempCLow": -3,
+          "tempCHigh": -2,
+          "cloudFree": 10,
+          "freezingLevel": 500,
+          "visibility": "poor",
+          "amSky": "snow",
+          "pmSky": "partly-cloudy",
+          "status": "poor",
+          "reason": "upland gales 50mph, snow/whiteout clearing slowly, 10% cloud-free"
+        },
+        {
+          "sky": "snow",
+          "windMphLow": 20,
+          "windMphHigh": 50,
           "windDir": "SW",
           "tempCLow": -2,
-          "tempCHigh": -2,
+          "tempCHigh": 0,
           "cloudFree": 20,
           "freezingLevel": 600,
           "visibility": "poor",
           "amSky": "snow",
           "pmSky": "snow",
           "status": "poor",
-          "reason": "snow to 200-400m, risk whiteout, 50mph gusts, feels -13C in wind"
+          "reason": "50mph gusts, frequent snow, near-zero visibility, risk thunder"
+        },
+        {
+          "sky": "snow",
+          "windMphLow": 40,
+          "windMphHigh": 50,
+          "windDir": "W",
+          "tempCLow": 0,
+          "tempCHigh": 0,
+          "cloudFree": 10,
+          "freezingLevel": 850,
+          "visibility": "poor",
+          "amSky": "snow",
+          "pmSky": "snow",
+          "status": "poor",
+          "reason": "50mph winds, persistent snow, cloud base 350-600m, less than 10% cloud-free"
         }
       ]
     },
@@ -60,49 +60,49 @@
       "name": "West Highlands",
       "forecast": [
         {
-          "sky": "cloud",
-          "windMphLow": 15,
-          "windMphHigh": 30,
-          "windDir": "E",
-          "tempCLow": 1,
-          "tempCHigh": 1,
+          "sky": "snow",
+          "windMphLow": 35,
+          "windMphHigh": 50,
+          "windDir": "NW",
+          "tempCLow": -2,
+          "tempCHigh": 0,
           "cloudFree": 10,
-          "freezingLevel": 1100,
+          "freezingLevel": 600,
           "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "cloud",
+          "amSky": "snow",
+          "pmSky": "partly-cloudy",
           "status": "poor",
-          "reason": "almost nil cloud-free summits, persistent rain, fog below 400m widely"
+          "reason": "gales 50mph, snow clearing slowly, 10% cloud-free, wind chill -14C"
         },
         {
           "sky": "snow",
           "windMphLow": 25,
-          "windMphHigh": 40,
-          "windDir": "NW",
-          "tempCLow": -2,
-          "tempCHigh": 0,
-          "cloudFree": 45,
-          "freezingLevel": 650,
-          "visibility": "moderate",
-          "amSky": "snow",
-          "pmSky": "partly-cloudy",
-          "status": "poor",
-          "reason": "snow to 400m, 40mph winds, wind chill considerable, poor vis in precipitation"
-        },
-        {
-          "sky": "snow",
-          "windMphLow": 30,
           "windMphHigh": 50,
           "windDir": "SW",
           "tempCLow": -2,
-          "tempCHigh": -2,
+          "tempCHigh": 0,
           "cloudFree": 10,
           "freezingLevel": 600,
           "visibility": "poor",
           "amSky": "snow",
           "pmSky": "snow",
           "status": "poor",
-          "reason": "snow to 200-400m, risk whiteout, 50mph gusts, feels -12C in wind, thunder risk"
+          "reason": "50mph, frequent snow/whiteout, 10% cloud-free, thunder risk"
+        },
+        {
+          "sky": "snow",
+          "windMphLow": 35,
+          "windMphHigh": 45,
+          "windDir": "W",
+          "tempCLow": 0,
+          "tempCHigh": 0,
+          "cloudFree": 10,
+          "freezingLevel": 850,
+          "visibility": "poor",
+          "amSky": "snow",
+          "pmSky": "snow",
+          "status": "poor",
+          "reason": "45mph, persistent snow above 650m, cloud base 350-600m, under 10% cloud-free"
         }
       ]
     },
@@ -110,49 +110,49 @@
       "name": "Cairngorms & Monadhliath",
       "forecast": [
         {
-          "sky": "cloud",
-          "windMphLow": 15,
-          "windMphHigh": 35,
-          "windDir": "E",
-          "tempCLow": 1,
-          "tempCHigh": 1,
-          "cloudFree": 5,
-          "freezingLevel": 1100,
-          "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "rain",
-          "status": "poor",
-          "reason": "constant low cloud, frequent rain, almost nil cloud-free summits, snow above 900m"
-        },
-        {
           "sky": "snow",
-          "windMphLow": 30,
+          "windMphLow": 45,
           "windMphHigh": 45,
           "windDir": "NW",
           "tempCLow": -3,
           "tempCHigh": -1,
           "cloudFree": 10,
-          "freezingLevel": 675,
+          "freezingLevel": 500,
           "visibility": "poor",
           "amSky": "snow",
           "pmSky": "cloud",
           "status": "poor",
-          "reason": "frequent snow Cairngorms, 45mph winds, near whiteout, wind chill considerable"
+          "reason": "45mph gales, heavy snow N Cairngorms, whiteout, 10% cloud-free"
         },
         {
           "sky": "snow",
-          "windMphLow": 30,
+          "windMphLow": 40,
           "windMphHigh": 50,
           "windDir": "SW",
           "tempCLow": -2,
           "tempCHigh": -2,
           "cloudFree": 20,
-          "freezingLevel": 550,
+          "freezingLevel": 500,
           "visibility": "poor",
           "amSky": "snow",
           "pmSky": "snow",
           "status": "poor",
-          "reason": "snow on and off, whiteout risk east of Ben Alder, 50mph gusts, feels -14C"
+          "reason": "50mph, frequent snow/whiteout Ben Alder to Drumochter, 20% cloud-free"
+        },
+        {
+          "sky": "snow",
+          "windMphLow": 40,
+          "windMphHigh": 50,
+          "windDir": "W",
+          "tempCLow": 0,
+          "tempCHigh": 0,
+          "cloudFree": 20,
+          "freezingLevel": 850,
+          "visibility": "moderate",
+          "amSky": "snow",
+          "pmSky": "partly-cloudy",
+          "status": "poor",
+          "reason": "50mph, snow showers west of A9, cloud 500-750m, strenuous walking"
         }
       ]
     },
@@ -160,49 +160,49 @@
       "name": "Southeastern Highlands",
       "forecast": [
         {
-          "sky": "rain",
-          "windMphLow": 20,
-          "windMphHigh": 40,
-          "windDir": "E",
-          "tempCLow": 1,
-          "tempCHigh": 1,
-          "cloudFree": 5,
-          "freezingLevel": 1100,
-          "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "rain",
-          "status": "poor",
-          "reason": "constant low cloud, frequent rain all day, heaviest Angus, almost nil cloud-free"
-        },
-        {
-          "sky": "cloud",
-          "windMphLow": 30,
-          "windMphHigh": 45,
+          "sky": "snow",
+          "windMphLow": 40,
+          "windMphHigh": 50,
           "windDir": "NW",
           "tempCLow": -2,
           "tempCHigh": 0,
           "cloudFree": 20,
-          "freezingLevel": 700,
-          "visibility": "moderate",
+          "freezingLevel": 600,
+          "visibility": "poor",
           "amSky": "snow",
-          "pmSky": "cloud",
+          "pmSky": "partly-cloudy",
           "status": "poor",
-          "reason": "showery snow east of Glenshee, 45mph winds, poor visibility in precipitation"
+          "reason": "gales 50mph, snow Glenshee/N Angus, poor visibility, wind chill -14C"
         },
         {
           "sky": "snow",
-          "windMphLow": 30,
-          "windMphHigh": 50,
+          "windMphLow": 40,
+          "windMphHigh": 45,
           "windDir": "SW",
           "tempCLow": -2,
           "tempCHigh": -2,
           "cloudFree": 10,
-          "freezingLevel": 550,
+          "freezingLevel": 500,
           "visibility": "poor",
           "amSky": "snow",
           "pmSky": "snow",
           "status": "poor",
-          "reason": "frequent snow west of A9, whiteout risk, 50mph gusts, feels -12C in wind"
+          "reason": "45mph, frequent snow/whiteout west of A9, 10% cloud-free, cloud 300-600m"
+        },
+        {
+          "sky": "snow",
+          "windMphLow": 40,
+          "windMphHigh": 45,
+          "windDir": "W",
+          "tempCLow": 0,
+          "tempCHigh": 0,
+          "cloudFree": 20,
+          "freezingLevel": 850,
+          "visibility": "moderate",
+          "amSky": "snow",
+          "pmSky": "partly-cloudy",
+          "status": "poor",
+          "reason": "45mph, snow showers central highlands, cloud 500-750m, strenuous walking"
         }
       ]
     },
@@ -211,33 +211,18 @@
       "forecast": [
         {
           "sky": "rain",
-          "windMphLow": 15,
-          "windMphHigh": 30,
-          "windDir": "SE",
-          "tempCLow": 2,
-          "tempCHigh": 2,
-          "cloudFree": 5,
-          "freezingLevel": 9999,
-          "visibility": "poor",
-          "amSky": "rain",
-          "pmSky": "cloud",
-          "status": "poor",
-          "reason": "constant low cloud, frequent rain especially Borders, fog below 300m, nil cloud-free"
-        },
-        {
-          "sky": "rain",
           "windMphLow": 30,
           "windMphHigh": 40,
           "windDir": "NW",
           "tempCLow": 1,
-          "tempCHigh": 2,
-          "cloudFree": 45,
+          "tempCHigh": 3,
+          "cloudFree": 20,
           "freezingLevel": 9999,
           "visibility": "moderate",
           "amSky": "rain",
           "pmSky": "partly-cloudy",
           "status": "poor",
-          "reason": "40mph winds, rain edging east, low confidence timing, wind chill considerable"
+          "reason": "near-gale 40mph, rain easing slowly, cloud 450-700m, wind chill -12C"
         },
         {
           "sky": "snow",
@@ -247,19 +232,34 @@
           "tempCLow": -1,
           "tempCHigh": 1,
           "cloudFree": 20,
-          "freezingLevel": 750,
+          "freezingLevel": 650,
           "visibility": "poor",
           "amSky": "snow",
           "pmSky": "snow",
           "status": "poor",
-          "reason": "snow to 500m, whiteout risk, 45mph gusts, feels -10C in wind, squally showers"
+          "reason": "45mph, frequent snow to 500m, appalling visibility, cloud 300-600m"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 30,
+          "windMphHigh": 40,
+          "windDir": "W",
+          "tempCLow": 1,
+          "tempCHigh": 1,
+          "cloudFree": 30,
+          "freezingLevel": 850,
+          "visibility": "good",
+          "amSky": "rain",
+          "pmSky": "partly-cloudy",
+          "status": "marginal",
+          "reason": "40mph Galloway, sleet above 650m, cloud shrouding tops west of M74"
         }
       ]
     }
   ],
-  "_generated": "2026-12-18T20:29:47.547Z",
-  "_anchorDate": "2026-12-19",
-  "_mwisUpdatedAt": "2026-12-18T15:08:00.000Z",
+  "_generated": "2026-12-19T19:48:09.769Z",
+  "_anchorDate": "2026-12-20",
+  "_mwisUpdatedAt": "2026-12-19T12:27:00.000Z",
   "_model": "claude-sonnet-4-6",
   "_promptVersion": "2026-10-18",
   "_schemaVersion": 2
