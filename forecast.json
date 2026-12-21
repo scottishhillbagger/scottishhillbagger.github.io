@@ -1,44 +1,28 @@
 {
   "days": [
-    "Mon",
     "Tue",
-    "Wed"
+    "Wed",
+    "Thu"
   ],
-  "updatedAt": "2026-12-20T15:00:00.000Z",
+  "updatedAt": "2026-12-21T15:00:00.000Z",
   "regions": [
     {
       "name": "Northwest Highlands",
       "forecast": [
         {
           "sky": "snow",
-          "windMphLow": 40,
-          "windMphHigh": 50,
-          "gustMph": 50,
-          "windDir": "SW",
-          "tempCLow": -2,
-          "tempCHigh": 0,
-          "cloudFree": 20,
-          "freezingLevel": 600,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "snow",
-          "status": "poor",
-          "reason": "gales 50mph, hill snow, whiteout risk, -2C on tops"
-        },
-        {
-          "sky": "snow",
-          "windMphLow": 40,
-          "windMphHigh": 45,
+          "windMphLow": 30,
+          "windMphHigh": 40,
           "windDir": "W",
           "tempCLow": 0,
           "tempCHigh": 0,
-          "cloudFree": 10,
+          "cloudFree": 20,
           "freezingLevel": 850,
           "visibility": "poor",
           "amSky": "snow",
-          "pmSky": "rain",
+          "pmSky": "partly-cloudy",
           "status": "poor",
-          "reason": "gales 40-45mph, tops mostly covered, snow showers west, severe gales developing night"
+          "reason": "windy, cold, snow showers west, tops often covered, -12C wind chill"
         },
         {
           "sky": "rain",
@@ -53,7 +37,22 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "50-70mph gusts blow you over, persistent rain, extensive cloud, poor visibility"
+          "reason": "50-70mph gales, near-constant rain west, extensive cloud, mobility impossible"
+        },
+        {
+          "sky": "rain",
+          "windMphLow": 50,
+          "windMphHigh": 70,
+          "windDir": "SW",
+          "tempCLow": 6,
+          "tempCHigh": 6,
+          "cloudFree": 10,
+          "freezingLevel": 9999,
+          "visibility": "poor",
+          "amSky": "rain",
+          "pmSky": "rain",
+          "status": "poor",
+          "reason": "50-70mph SW gales, persistent rain, blanket low cloud, streams in spate"
         }
       ]
     },
@@ -61,35 +60,19 @@
       "name": "West Highlands",
       "forecast": [
         {
-          "sky": "snow",
-          "windMphLow": 40,
-          "windMphHigh": 50,
-          "gustMph": 50,
-          "windDir": "SW",
-          "tempCLow": -2,
-          "tempCHigh": 0,
-          "cloudFree": 10,
-          "freezingLevel": 600,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "snow",
-          "status": "poor",
-          "reason": "gales 50mph, persistent hill snow, whiteout risk, -2C tops"
-        },
-        {
-          "sky": "snow",
-          "windMphLow": 30,
+          "sky": "partly-cloudy",
+          "windMphLow": 25,
           "windMphHigh": 40,
           "windDir": "W",
           "tempCLow": 0,
           "tempCHigh": 0,
-          "cloudFree": 10,
+          "cloudFree": 20,
           "freezingLevel": 850,
-          "visibility": "poor",
+          "visibility": "moderate",
           "amSky": "snow",
-          "pmSky": "rain",
+          "pmSky": "partly-cloudy",
           "status": "poor",
-          "reason": "30-40mph, tops mostly covered, snow showers coasts, severe gales developing night"
+          "reason": "blustery 25-40mph, snow flurries coastal mountains, -12C wind chill, tops often covered"
         },
         {
           "sky": "rain",
@@ -104,7 +87,22 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "50-70mph could blow you over, heavy persistent rain, streams in spate"
+          "reason": "50-70mph gales, near-constant heavy rain, blanket cloud, mobility impossible"
+        },
+        {
+          "sky": "rain",
+          "windMphLow": 50,
+          "windMphHigh": 70,
+          "windDir": "SW",
+          "tempCLow": 6,
+          "tempCHigh": 6,
+          "cloudFree": 10,
+          "freezingLevel": 9999,
+          "visibility": "poor",
+          "amSky": "rain",
+          "pmSky": "rain",
+          "status": "poor",
+          "reason": "50-70mph SW gales, continuing heavy rain, blanket low cloud, flooding expected"
         }
       ]
     },
@@ -112,35 +110,19 @@
       "name": "Cairngorms & Monadhliath",
       "forecast": [
         {
-          "sky": "snow",
-          "windMphLow": 35,
-          "windMphHigh": 50,
-          "gustMph": 50,
-          "windDir": "SW",
-          "tempCLow": -2,
-          "tempCHigh": -2,
-          "cloudFree": 20,
-          "freezingLevel": 500,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "snow",
-          "status": "poor",
-          "reason": "gales 50mph, hill snow whiteout risk, -2C, freezing level 400-600m"
-        },
-        {
           "sky": "partly-cloudy",
-          "windMphLow": 30,
+          "windMphLow": 25,
           "windMphHigh": 40,
           "windDir": "W",
           "tempCLow": 0,
           "tempCHigh": 0,
-          "cloudFree": 40,
+          "cloudFree": 55,
           "freezingLevel": 850,
           "visibility": "good",
-          "amSky": "cloud",
+          "amSky": "partly-cloudy",
           "pmSky": "partly-cloudy",
           "status": "marginal",
-          "reason": "30-40mph sustained on plateau, snow showers west, 0C on tops with wind chill -12C"
+          "reason": "blustery 25-40mph plateau, -12C wind chill, full winter conditions, snow flurries west A9"
         },
         {
           "sky": "rain",
@@ -155,7 +137,22 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "50-70mph gusts blow you over, persistent rain heaviest near Drumochter"
+          "reason": "50-70mph gales, persistent rain heaviest near Drumochter, extensive cloud, immobilising gusts"
+        },
+        {
+          "sky": "rain",
+          "windMphLow": 50,
+          "windMphHigh": 70,
+          "windDir": "SW",
+          "tempCLow": 6,
+          "tempCHigh": 6,
+          "cloudFree": 10,
+          "freezingLevel": 9999,
+          "visibility": "poor",
+          "amSky": "rain",
+          "pmSky": "rain",
+          "status": "poor",
+          "reason": "50-70mph SW gales, continuing rain heaviest near Drumochter, blanket low cloud"
         }
       ]
     },
@@ -163,35 +160,19 @@
       "name": "Southeastern Highlands",
       "forecast": [
         {
-          "sky": "snow",
-          "windMphLow": 30,
-          "windMphHigh": 45,
-          "gustMph": 45,
-          "windDir": "SW",
-          "tempCLow": -2,
-          "tempCHigh": -2,
-          "cloudFree": 10,
-          "freezingLevel": 500,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "snow",
-          "status": "poor",
-          "reason": "gales 45mph, hill snow whiteout risk west of A9, -2C on tops"
-        },
-        {
           "sky": "partly-cloudy",
-          "windMphLow": 30,
+          "windMphLow": 25,
           "windMphHigh": 35,
           "windDir": "W",
           "tempCLow": 0,
           "tempCHigh": 0,
-          "cloudFree": 40,
+          "cloudFree": 55,
           "freezingLevel": 850,
           "visibility": "good",
-          "amSky": "cloud",
+          "amSky": "partly-cloudy",
           "pmSky": "partly-cloudy",
           "status": "marginal",
-          "reason": "30-35mph, 0C wind chill -10C, snow showers central highlands, severe gales overnight"
+          "reason": "blustery 25-35mph, -10C wind chill, winter conditions, snow flurries central highlands"
         },
         {
           "sky": "rain",
@@ -206,7 +187,22 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "50-70mph gusts blow you over, persistent rain heaviest west of A9"
+          "reason": "50-70mph gales, rain most of day heaviest west A9, extensive cloud, mobility impossible"
+        },
+        {
+          "sky": "rain",
+          "windMphLow": 50,
+          "windMphHigh": 70,
+          "windDir": "SW",
+          "tempCLow": 6,
+          "tempCHigh": 6,
+          "cloudFree": 10,
+          "freezingLevel": 9999,
+          "visibility": "poor",
+          "amSky": "rain",
+          "pmSky": "rain",
+          "status": "poor",
+          "reason": "50-70mph SW gales, persistent rain central highlands, blanket low cloud, streams in spate"
         }
       ]
     },
@@ -214,39 +210,23 @@
       "name": "Southern Uplands",
       "forecast": [
         {
-          "sky": "snow",
-          "windMphLow": 30,
-          "windMphHigh": 45,
-          "gustMph": 45,
-          "windDir": "SW",
-          "tempCLow": -1,
-          "tempCHigh": 1,
-          "cloudFree": 20,
-          "freezingLevel": 750,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "snow",
-          "status": "poor",
-          "reason": "gales 45mph, persistent snow to 500m, whiteout, appalling visibility"
-        },
-        {
           "sky": "partly-cloudy",
-          "windMphLow": 30,
+          "windMphLow": 25,
           "windMphHigh": 30,
           "windDir": "W",
           "tempCLow": 1,
           "tempCHigh": 1,
-          "cloudFree": 50,
+          "cloudFree": 65,
           "freezingLevel": 800,
           "visibility": "good",
-          "amSky": "cloud",
+          "amSky": "snow",
           "pmSky": "partly-cloudy",
           "status": "marginal",
-          "reason": "30mph, sleet/snow above 600m, showers west, gales developing overnight"
+          "reason": "blustery 25-30mph, snow flurries west Galloway, -8C wind chill, winter conditions tops"
         },
         {
           "sky": "rain",
-          "windMphLow": 40,
+          "windMphLow": 45,
           "windMphHigh": 60,
           "windDir": "WSW",
           "tempCLow": 5,
@@ -257,14 +237,29 @@
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "40-60mph gusts blow you over, persistent rain widely, poor visibility"
+          "reason": "45-60mph gales rising, persistent rain, extensive cloud from mid elevations, gusts blow you over"
+        },
+        {
+          "sky": "rain",
+          "windMphLow": 45,
+          "windMphHigh": 60,
+          "windDir": "SW",
+          "tempCLow": 7,
+          "tempCHigh": 7,
+          "cloudFree": 10,
+          "freezingLevel": 9999,
+          "visibility": "poor",
+          "amSky": "rain",
+          "pmSky": "rain",
+          "status": "poor",
+          "reason": "45-60mph SW gales, persistent rain heaviest west, blanket low cloud, streams in spate"
         }
       ]
     }
   ],
-  "_generated": "2026-12-20T19:59:53.277Z",
-  "_anchorDate": "2026-12-21",
-  "_mwisUpdatedAt": "2026-12-20T15:00:00.000Z",
+  "_generated": "2026-12-21T22:59:42.521Z",
+  "_anchorDate": "2026-12-22",
+  "_mwisUpdatedAt": "2026-12-21T15:00:00.000Z",
   "_model": "claude-sonnet-4-6",
   "_promptVersion": "2026-10-18",
   "_schemaVersion": 2
