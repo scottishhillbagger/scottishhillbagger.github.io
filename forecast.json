@@ -1,59 +1,59 @@
 {
   "days": [
-    "Mon",
     "Tue",
-    "Wed"
+    "Wed",
+    "Thu"
   ],
-  "updatedAt": "2026-12-27T15:22:00.000Z",
+  "updatedAt": "2026-12-28T15:38:00.000Z",
   "regions": [
     {
       "name": "Northwest Highlands",
       "forecast": [
         {
           "sky": "snow",
-          "windMphLow": 50,
-          "windMphHigh": 60,
-          "gustMph": 70,
-          "windDir": "W",
-          "tempCLow": -1,
-          "tempCHigh": -1,
-          "cloudFree": 5,
-          "freezingLevel": 800,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "snow",
-          "status": "poor",
-          "reason": "severe gales 70mph gusts, squally hail/snow, below freezing on tops"
-        },
-        {
-          "sky": "snow",
           "windMphLow": 35,
           "windMphHigh": 50,
           "windDir": "WSW",
-          "tempCLow": 0,
-          "tempCHigh": 0,
-          "cloudFree": 20,
-          "freezingLevel": 800,
+          "tempCLow": -1,
+          "tempCHigh": -1,
+          "cloudFree": 10,
+          "freezingLevel": 750,
           "visibility": "poor",
           "amSky": "snow",
           "pmSky": "snow",
           "status": "poor",
-          "reason": "near-constant snow/hail, gales 35-50mph, often poor visibility on tops"
+          "reason": "upland gales 35-50mph, frequent snow/hail, whiteout, -12 to -15C chill"
         },
         {
           "sky": "snow",
           "windMphLow": 35,
           "windMphHigh": 50,
-          "windDir": "SSW",
+          "windDir": "SW",
           "tempCLow": -3,
           "tempCHigh": -3,
           "cloudFree": 10,
-          "freezingLevel": 600,
+          "freezingLevel": 500,
           "visibility": "poor",
           "amSky": "snow",
           "pmSky": "snow",
           "status": "poor",
-          "reason": "frequent snow/hail Skye, gales 35-50mph, whiteout, freezing level 600m"
+          "reason": "near-constant snow/hail Skye, gales 35-50mph, whiteout, -10 to -15C chill"
+        },
+        {
+          "sky": "snow",
+          "windMphLow": 30,
+          "windMphHigh": 50,
+          "gustMph": 50,
+          "windDir": "NW",
+          "tempCLow": -3,
+          "tempCHigh": -3,
+          "cloudFree": 10,
+          "freezingLevel": 500,
+          "visibility": "poor",
+          "amSky": "snow",
+          "pmSky": "snow",
+          "status": "poor",
+          "reason": "heavy snow/hail showers, squally gusts, whiteout, -12 to -17C chill"
         }
       ]
     },
@@ -62,34 +62,18 @@
       "forecast": [
         {
           "sky": "snow",
-          "windMphLow": 50,
-          "windMphHigh": 65,
-          "gustMph": 75,
-          "windDir": "W",
-          "tempCLow": -1,
-          "tempCHigh": -1,
-          "cloudFree": 5,
-          "freezingLevel": 800,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "snow",
-          "status": "poor",
-          "reason": "severe gales 75mph gusts, squally hail/snow, below freezing, near-nil cloud-free"
-        },
-        {
-          "sky": "snow",
           "windMphLow": 40,
           "windMphHigh": 55,
           "windDir": "WSW",
-          "tempCLow": 0,
-          "tempCHigh": 2,
+          "tempCLow": -1,
+          "tempCHigh": 1,
           "cloudFree": 10,
           "freezingLevel": 900,
           "visibility": "poor",
           "amSky": "snow",
           "pmSky": "snow",
           "status": "poor",
-          "reason": "persistent snow above 700m, gales 40-55mph, overcast and murky all day"
+          "reason": "gales 40-55mph, persistent snow/hail, whiteout tops, -10 to -15C chill"
         },
         {
           "sky": "snow",
@@ -99,12 +83,28 @@
           "tempCLow": -3,
           "tempCHigh": -3,
           "cloudFree": 10,
-          "freezingLevel": 600,
+          "freezingLevel": 500,
           "visibility": "poor",
           "amSky": "snow",
           "pmSky": "snow",
           "status": "poor",
-          "reason": "near-constant heavy snow/hail, blizzard periods, gales 40-55mph, whiteout"
+          "reason": "near-constant heavy snow, blizzard, gales 40-55mph, -15 to -18C chill"
+        },
+        {
+          "sky": "snow",
+          "windMphLow": 40,
+          "windMphHigh": 55,
+          "gustMph": 55,
+          "windDir": "NW",
+          "tempCLow": -3,
+          "tempCHigh": -3,
+          "cloudFree": 20,
+          "freezingLevel": 500,
+          "visibility": "poor",
+          "amSky": "snow",
+          "pmSky": "snow",
+          "status": "poor",
+          "reason": "heavy snow/hail showers, squally gusts 40-55mph, whiteout, -15 to -18C chill"
         }
       ]
     },
@@ -113,10 +113,9 @@
       "forecast": [
         {
           "sky": "snow",
-          "windMphLow": 50,
-          "windMphHigh": 65,
-          "gustMph": 75,
-          "windDir": "W",
+          "windMphLow": 35,
+          "windMphHigh": 50,
+          "windDir": "WSW",
           "tempCLow": -1,
           "tempCHigh": -1,
           "cloudFree": 20,
@@ -125,22 +124,7 @@
           "amSky": "snow",
           "pmSky": "snow",
           "status": "poor",
-          "reason": "severe gales 75mph gusts, squally snow/hail, below freezing, appalling visibility"
-        },
-        {
-          "sky": "snow",
-          "windMphLow": 40,
-          "windMphHigh": 55,
-          "windDir": "WSW",
-          "tempCLow": 0,
-          "tempCHigh": 0,
-          "cloudFree": 20,
-          "freezingLevel": 900,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "snow",
-          "status": "poor",
-          "reason": "persistent snow west of A9, gales 40-55mph, cloud shrouding above 800-1000m"
+          "reason": "gales 35-50mph, persistent snow west/Drumochter, whiteout, -10 to -15C chill"
         },
         {
           "sky": "snow",
@@ -150,12 +134,28 @@
           "tempCLow": -3,
           "tempCHigh": -3,
           "cloudFree": 20,
-          "freezingLevel": 600,
+          "freezingLevel": 450,
           "visibility": "poor",
           "amSky": "snow",
           "pmSky": "snow",
           "status": "poor",
-          "reason": "blizzard conditions Drumochter, gales 35-50mph, freezing level 600m, whiteout"
+          "reason": "blizzard conditions Drumochter, gales 35-50mph, whiteout, -15C chill factor"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 35,
+          "windMphHigh": 50,
+          "gustMph": 50,
+          "windDir": "NW",
+          "tempCLow": -3,
+          "tempCHigh": -3,
+          "cloudFree": 30,
+          "freezingLevel": 450,
+          "visibility": "moderate",
+          "amSky": "partly-cloudy",
+          "pmSky": "partly-cloudy",
+          "status": "poor",
+          "reason": "squally gusts, severe -15 to -18C chill, snow showers, near-zero visibility in cloud"
         }
       ]
     },
@@ -164,34 +164,18 @@
       "forecast": [
         {
           "sky": "snow",
-          "windMphLow": 50,
-          "windMphHigh": 60,
-          "gustMph": 70,
-          "windDir": "W",
-          "tempCLow": -1,
-          "tempCHigh": -1,
-          "cloudFree": 10,
-          "freezingLevel": 800,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "snow",
-          "status": "poor",
-          "reason": "severe gales 70mph gusts, squally snow/hail, below freezing, near-nil cloud-free"
-        },
-        {
-          "sky": "snow",
           "windMphLow": 40,
-          "windMphHigh": 55,
+          "windMphHigh": 50,
           "windDir": "WSW",
-          "tempCLow": 0,
-          "tempCHigh": 1,
+          "tempCLow": -1,
+          "tempCHigh": 0,
           "cloudFree": 20,
-          "freezingLevel": 900,
+          "freezingLevel": 850,
           "visibility": "poor",
           "amSky": "snow",
           "pmSky": "snow",
           "status": "poor",
-          "reason": "persistent snow/rain, gales 40-55mph, cloud above 600-800m, appalling visibility"
+          "reason": "gales 40-50mph, persistent snow/rain, whiteout tops, -10 to -15C chill"
         },
         {
           "sky": "snow",
@@ -201,12 +185,28 @@
           "tempCLow": -3,
           "tempCHigh": -3,
           "cloudFree": 10,
-          "freezingLevel": 600,
+          "freezingLevel": 500,
           "visibility": "poor",
           "amSky": "snow",
           "pmSky": "snow",
           "status": "poor",
-          "reason": "blizzard conditions central highlands, gales 40-50mph, freezing level 600m, whiteout"
+          "reason": "blizzard west, gales 40-50mph possibly 60mph, whiteout, -15C chill factor"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 35,
+          "windMphHigh": 50,
+          "gustMph": 50,
+          "windDir": "NW",
+          "tempCLow": -3,
+          "tempCHigh": -3,
+          "cloudFree": 60,
+          "freezingLevel": 450,
+          "visibility": "good",
+          "amSky": "partly-cloudy",
+          "pmSky": "partly-cloudy",
+          "status": "poor",
+          "reason": "squally gusts, severe -15 to -18C chill, few showers, very poor visibility in snow"
         }
       ]
     },
@@ -214,34 +214,19 @@
       "name": "Southern Uplands",
       "forecast": [
         {
-          "sky": "snow",
-          "windMphLow": 45,
-          "windMphHigh": 55,
-          "windDir": "W",
-          "tempCLow": 1,
-          "tempCHigh": 1,
-          "cloudFree": 10,
-          "freezingLevel": 9999,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "snow",
-          "status": "poor",
-          "reason": "gales 45-55mph, squally snow/hail showers, rarely clearing cloud, poor visibility"
-        },
-        {
           "sky": "rain",
-          "windMphLow": 35,
+          "windMphLow": 40,
           "windMphHigh": 50,
           "windDir": "WSW",
-          "tempCLow": 4,
-          "tempCHigh": 5,
-          "cloudFree": 20,
+          "tempCLow": 2,
+          "tempCHigh": 3,
+          "cloudFree": 10,
           "freezingLevel": 9999,
           "visibility": "poor",
           "amSky": "rain",
           "pmSky": "rain",
           "status": "poor",
-          "reason": "persistent heavy rain Galloway, gales 35-50mph, cloud above 500-600m west"
+          "reason": "gales 40-50mph, persistent heavy rain Galloway, extensive cloud, -12C chill"
         },
         {
           "sky": "snow",
@@ -251,19 +236,35 @@
           "tempCLow": -1,
           "tempCHigh": -1,
           "cloudFree": 20,
-          "freezingLevel": 600,
+          "freezingLevel": 500,
           "visibility": "poor",
           "amSky": "snow",
           "pmSky": "snow",
           "status": "poor",
-          "reason": "snow/hail showers, gales rising to 60mph tops, whiteout, freezing level 600m"
+          "reason": "gales possibly 60mph tops, snow/hail, whiteout, -15C chill factor"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 35,
+          "windMphHigh": 50,
+          "gustMph": 50,
+          "windDir": "NW",
+          "tempCLow": -2,
+          "tempCHigh": -2,
+          "cloudFree": 50,
+          "freezingLevel": 500,
+          "visibility": "good",
+          "amSky": "snow",
+          "pmSky": "partly-cloudy",
+          "status": "poor",
+          "reason": "heavy snow/hail Galloway, squally gusts, -15C chill, whiteout in western showers"
         }
       ]
     }
   ],
-  "_generated": "2026-12-27T20:38:05.461Z",
-  "_anchorDate": "2026-12-28",
-  "_mwisUpdatedAt": "2026-12-27T15:22:00.000Z",
+  "_generated": "2026-12-29T00:37:09.012Z",
+  "_anchorDate": "2026-12-29",
+  "_mwisUpdatedAt": "2026-12-28T15:38:00.000Z",
   "_model": "claude-sonnet-4-6",
   "_promptVersion": "2026-10-18",
   "_schemaVersion": 2
