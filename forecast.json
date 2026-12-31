@@ -1,44 +1,28 @@
 {
   "days": [
-    "Thu",
     "Fri",
-    "Sat"
+    "Sat",
+    "Sun"
   ],
-  "updatedAt": "2026-12-30T12:22:00.000Z",
+  "updatedAt": "2026-12-31T16:13:00.000Z",
   "regions": [
     {
       "name": "Northwest Highlands",
       "forecast": [
         {
           "sky": "snow",
-          "windMphLow": 40,
-          "windMphHigh": 50,
-          "gustMph": 50,
-          "windDir": "NW",
-          "tempCLow": -3,
-          "tempCHigh": -3,
-          "cloudFree": 10,
-          "freezingLevel": 450,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "snow",
-          "status": "poor",
-          "reason": "upland gales 40-50mph, whiteout, snow showers, -16C wind chill"
-        },
-        {
-          "sky": "partly-cloudy",
-          "windMphLow": 20,
+          "windMphLow": 25,
           "windMphHigh": 30,
           "windDir": "N",
           "tempCLow": -3,
           "tempCHigh": -3,
-          "cloudFree": 30,
-          "freezingLevel": 500,
+          "cloudFree": 20,
+          "freezingLevel": 650,
           "visibility": "good",
           "amSky": "snow",
-          "pmSky": "partly-cloudy",
-          "status": "marginal",
-          "reason": "winter conditions, snow showers near coast, -12C wind chill, terrain frozen"
+          "pmSky": "snow",
+          "status": "poor",
+          "reason": "heavy snow/hail showers, terrain frozen, -12C wind chill, 20% cloud-free"
         },
         {
           "sky": "snow",
@@ -49,11 +33,26 @@
           "tempCHigh": -3,
           "cloudFree": 20,
           "freezingLevel": 450,
-          "visibility": "poor",
+          "visibility": "good",
+          "amSky": "snow",
+          "pmSky": "snow",
+          "status": "poor",
+          "reason": "snow/hail showers inland, 25-35mph, freezing level 450m, arduous walking"
+        },
+        {
+          "sky": "snow",
+          "windMphLow": 30,
+          "windMphHigh": 40,
+          "windDir": "N",
+          "tempCLow": -3,
+          "tempCHigh": -3,
+          "cloudFree": 30,
+          "freezingLevel": 500,
+          "visibility": "good",
           "amSky": "snow",
           "pmSky": "partly-cloudy",
           "status": "poor",
-          "reason": "snow showers inland, 25-35mph, -12C wind chill, terrain frozen, appalling vis in snow"
+          "reason": "gusts 40mph, frequent snow/hail showers, -14C wind chill, terrain frozen"
         }
       ]
     },
@@ -61,35 +60,19 @@
       "name": "West Highlands",
       "forecast": [
         {
-          "sky": "snow",
-          "windMphLow": 40,
-          "windMphHigh": 50,
-          "gustMph": 50,
-          "windDir": "NW",
-          "tempCLow": -3,
-          "tempCHigh": -3,
-          "cloudFree": 10,
-          "freezingLevel": 450,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "snow",
-          "status": "poor",
-          "reason": "upland gales 40-50mph, heavy snow showers west, whiteout, -15C wind chill"
-        },
-        {
           "sky": "partly-cloudy",
-          "windMphLow": 20,
+          "windMphLow": 25,
           "windMphHigh": 30,
           "windDir": "N",
           "tempCLow": -3,
           "tempCHigh": -3,
           "cloudFree": 40,
-          "freezingLevel": 500,
-          "visibility": "good",
-          "amSky": "snow",
+          "freezingLevel": 650,
+          "visibility": "excellent",
+          "amSky": "partly-cloudy",
           "pmSky": "partly-cloudy",
-          "status": "marginal",
-          "reason": "winter conditions, snow showers coastal hills, -12C wind chill, terrain frozen"
+          "status": "poor",
+          "reason": "terrain frozen, snow showers coastal hills, -12C wind chill, winter kit required"
         },
         {
           "sky": "partly-cloudy",
@@ -103,8 +86,23 @@
           "visibility": "good",
           "amSky": "snow",
           "pmSky": "partly-cloudy",
-          "status": "marginal",
-          "reason": "snow showers near coast, 25-35mph, -12C wind chill, appalling vis in snow"
+          "status": "poor",
+          "reason": "snow showers coastal hills, 25-35mph, arduous walking, freezing level 450m"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 30,
+          "windMphHigh": 40,
+          "windDir": "N",
+          "tempCLow": -3,
+          "tempCHigh": -3,
+          "cloudFree": 30,
+          "freezingLevel": 500,
+          "visibility": "good",
+          "amSky": "snow",
+          "pmSky": "partly-cloudy",
+          "status": "poor",
+          "reason": "gusts 40mph, coastal snow/hail showers, -12C wind chill, terrain frozen"
         }
       ]
     },
@@ -112,35 +110,19 @@
       "name": "Cairngorms & Monadhliath",
       "forecast": [
         {
-          "sky": "snow",
-          "windMphLow": 45,
-          "windMphHigh": 45,
-          "gustMph": 45,
-          "windDir": "NW",
-          "tempCLow": -3,
-          "tempCHigh": -3,
-          "cloudFree": 20,
-          "freezingLevel": 400,
-          "visibility": "poor",
-          "amSky": "snow",
-          "pmSky": "snow",
-          "status": "poor",
-          "reason": "upland gales 45mph, snow showers Deeside, whiteout, -16C wind chill"
-        },
-        {
           "sky": "partly-cloudy",
-          "windMphLow": 20,
-          "windMphHigh": 30,
+          "windMphLow": 25,
+          "windMphHigh": 35,
           "windDir": "N",
           "tempCLow": -3,
           "tempCHigh": -3,
-          "cloudFree": 20,
-          "freezingLevel": 500,
-          "visibility": "good",
+          "cloudFree": 30,
+          "freezingLevel": 700,
+          "visibility": "excellent",
           "amSky": "snow",
           "pmSky": "partly-cloudy",
-          "status": "marginal",
-          "reason": "winter conditions, snow showers Deeside/Cairngorms, -12C wind chill, terrain frozen"
+          "status": "poor",
+          "reason": "terrain frozen from glens, 35mph Cairngorms, snow showers Deeside, -12C chill"
         },
         {
           "sky": "snow",
@@ -150,12 +132,27 @@
           "tempCLow": -3,
           "tempCHigh": -3,
           "cloudFree": 30,
-          "freezingLevel": 400,
-          "visibility": "poor",
+          "freezingLevel": 700,
+          "visibility": "good",
           "amSky": "snow",
           "pmSky": "partly-cloudy",
           "status": "poor",
-          "reason": "30-40mph, snow showers Deeside to Cairngorms, -14C wind chill, terrain frozen"
+          "reason": "30-40mph, snow showers Deeside/Cairngorms, arduous walking, -14C wind chill"
+        },
+        {
+          "sky": "snow",
+          "windMphLow": 30,
+          "windMphHigh": 50,
+          "windDir": "N",
+          "tempCLow": -3,
+          "tempCHigh": -3,
+          "cloudFree": 20,
+          "freezingLevel": 400,
+          "visibility": "poor",
+          "amSky": "snow",
+          "pmSky": "snow",
+          "status": "poor",
+          "reason": "gusts 40-50mph Cairngorms, frequent snow showers, -15C wind chill, 20% cloud-free"
         }
       ]
     },
@@ -163,35 +160,19 @@
       "name": "Southeastern Highlands",
       "forecast": [
         {
-          "sky": "partly-cloudy",
-          "windMphLow": 40,
-          "windMphHigh": 50,
-          "gustMph": 50,
-          "windDir": "NW",
-          "tempCLow": -3,
-          "tempCHigh": -3,
-          "cloudFree": 20,
-          "freezingLevel": 400,
-          "visibility": "moderate",
-          "amSky": "snow",
-          "pmSky": "partly-cloudy",
-          "status": "poor",
-          "reason": "upland gales 40-50mph, snow flurries, -15C wind chill, terrain frozen"
-        },
-        {
-          "sky": "partly-cloudy",
-          "windMphLow": 20,
-          "windMphHigh": 30,
+          "sky": "sun",
+          "windMphLow": 25,
+          "windMphHigh": 35,
           "windDir": "N",
           "tempCLow": -3,
           "tempCHigh": -3,
           "cloudFree": 60,
-          "freezingLevel": 500,
-          "visibility": "good",
-          "amSky": "partly-cloudy",
+          "freezingLevel": 700,
+          "visibility": "excellent",
+          "amSky": "sun",
           "pmSky": "sun",
           "status": "marginal",
-          "reason": "winter conditions, snow risk Angus/Ochils, -12C wind chill, terrain frozen"
+          "reason": "bright sunshine, 60% cloud-free, full winter conditions, 35mph Glenshee"
         },
         {
           "sky": "partly-cloudy",
@@ -204,9 +185,24 @@
           "freezingLevel": 450,
           "visibility": "good",
           "amSky": "partly-cloudy",
+          "pmSky": "partly-cloudy",
+          "status": "marginal",
+          "reason": "30-40mph, winter conditions, snow showers Angus/Glenshee, -14C wind chill"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 30,
+          "windMphHigh": 50,
+          "windDir": "N",
+          "tempCLow": -3,
+          "tempCHigh": -3,
+          "cloudFree": 50,
+          "freezingLevel": 400,
+          "visibility": "excellent",
+          "amSky": "snow",
           "pmSky": "sun",
           "status": "marginal",
-          "reason": "30-40mph, -14C wind chill, snow risk Angus/Glenshee, terrain frozen"
+          "reason": "gusts 40-50mph highest summits, winter conditions, odd snow flurry, -14C chill"
         }
       ]
     },
@@ -215,33 +211,18 @@
       "forecast": [
         {
           "sky": "partly-cloudy",
-          "windMphLow": 35,
-          "windMphHigh": 40,
-          "windDir": "NW",
-          "tempCLow": -2,
-          "tempCHigh": -2,
-          "cloudFree": 30,
-          "freezingLevel": 550,
-          "visibility": "moderate",
-          "amSky": "partly-cloudy",
-          "pmSky": "sun",
-          "status": "poor",
-          "reason": "near-gale 35-40mph, heavy snow showers Galloway, -12C wind chill, terrain frozen"
-        },
-        {
-          "sky": "partly-cloudy",
           "windMphLow": 20,
           "windMphHigh": 30,
           "windDir": "N",
-          "tempCLow": -2,
-          "tempCHigh": -2,
+          "tempCLow": -1,
+          "tempCHigh": -1,
           "cloudFree": 80,
-          "freezingLevel": 450,
-          "visibility": "good",
-          "amSky": "partly-cloudy",
+          "freezingLevel": 600,
+          "visibility": "excellent",
+          "amSky": "sun",
           "pmSky": "sun",
           "status": "marginal",
-          "reason": "winter conditions, snow showers Galloway, -10C wind chill, frosty valleys"
+          "reason": "winter conditions, terrain frozen, snow showers risk Galloway, -10C wind chill"
         },
         {
           "sky": "partly-cloudy",
@@ -253,17 +234,32 @@
           "cloudFree": 80,
           "freezingLevel": 450,
           "visibility": "good",
-          "amSky": "partly-cloudy",
+          "amSky": "sun",
           "pmSky": "sun",
           "status": "marginal",
-          "reason": "25-35mph, -12C wind chill, snow flurries possible, terrain frozen"
+          "reason": "bright sunshine, 80% cloud-free, winter conditions, 35mph Borders, -12C chill"
+        },
+        {
+          "sky": "partly-cloudy",
+          "windMphLow": 30,
+          "windMphHigh": 30,
+          "windDir": "N",
+          "tempCLow": -2,
+          "tempCHigh": -2,
+          "cloudFree": 70,
+          "freezingLevel": 500,
+          "visibility": "excellent",
+          "amSky": "snow",
+          "pmSky": "sun",
+          "status": "marginal",
+          "reason": "winter conditions, snow/hail showers risk Galloway, 30mph, -12C wind chill"
         }
       ]
     }
   ],
-  "_generated": "2026-12-30T23:44:21.477Z",
-  "_anchorDate": "2026-12-31",
-  "_mwisUpdatedAt": "2026-12-30T12:22:00.000Z",
+  "_generated": "2026-12-31T21:51:29.193Z",
+  "_anchorDate": "2027-01-01",
+  "_mwisUpdatedAt": "2026-12-31T16:13:00.000Z",
   "_model": "claude-sonnet-4-6",
   "_promptVersion": "2026-10-18",
   "_schemaVersion": 2
